@@ -2,6 +2,7 @@
   "name": "stf",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Open-source accounting for sole traders and small startups",
   "type": "module",
   "scripts": {

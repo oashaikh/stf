@@ -1,7 +1,7 @@
 # STF-2: Database schema + migrations (Drizzle)
 
 > Machine-generated plan (model `opus`, effort `high`) for
-> http://oashaikh.local:9999/local-development/projects/9203edf1-6363-4ae0-9cde-3dfee92f1a09/issues/d185f6f0-55d2-408a-a9c0-2bb8871c8872. Progress below is written by the orchestrator; the
+> the STF-2 ticket. Progress below is written by the orchestrator; the
 > database copy is authoritative — editing this file does not change execution.
 
 ## Assumptions
@@ -114,7 +114,7 @@ ESLint couldn't find a configuration file. To set up a configuration file for th
 
     npm init @eslint/config
 
-ESLint looked for configuration files in /Users/oashaikh/Projects/PlaneServer/runtime/worktrees/STF-2/src and its ancestors. If it found none, it then looked in your home directory.
+ESLint looked for configuration files in <project root>/src and its ancestors. If it found none, it then looked in your home directory.
 
 If you think you already have a configuration file or if you need more help, please stop by the ESLint Discord server: https://eslint.org/chat
 ```
@@ -134,7 +134,7 @@ ESLint couldn't find a configuration file. To set up a configuration file for th
 
     npm init @eslint/config
 
-ESLint looked for configuration files in /Users/oashaikh/Projects/PlaneServer/runtime/worktrees/STF-2/src and its ancestors. If it found none, it then looked in your home directory.
+ESLint looked for configuration files in <project root>/src and its ancestors. If it found none, it then looked in your home directory.
 
 If you think you already have a configuration file or if you need more help, please stop by the ESLint Discord server: https://eslint.org/chat
 ```
@@ -154,7 +154,7 @@ ESLint couldn't find a configuration file. To set up a configuration file for th
 
     npm init @eslint/config
 
-ESLint looked for configuration files in /Users/oashaikh/Projects/PlaneServer/runtime/worktrees/STF-2/src and its ancestors. If it found none, it then looked in your home directory.
+ESLint looked for configuration files in <project root>/src and its ancestors. If it found none, it then looked in your home directory.
 
 If you think you already have a configuration file or if you need more help, please stop by the ESLint Discord server: https://eslint.org/chat
 ```

@@ -31,7 +31,7 @@ export function PrivacyPage() {
     <LegalPage title="Privacy policy">
       <Section heading="Who runs STF">
         <p>
-          STF is a bookkeeping and VAT tool for one owner. It is run by OJ Labs Ltd, who decide what is stored and why.
+          STF is a self-hosted bookkeeping and VAT tool for one owner. Whoever runs this copy of STF decides what is stored and why.
           Questions about your data: {CONTACT_EMAIL}.
         </p>
       </Section>
@@ -84,7 +84,7 @@ export function TermsPage() {
     <LegalPage title="Terms of use">
       <Section heading="What STF is">
         <p>
-          STF is a bookkeeping and VAT tool run by OJ Labs Ltd for a single owner. It is not open to the public and it
+          STF is a self-hosted bookkeeping and VAT tool for a single owner. It is not open to the public and it
           is not accountancy or tax advice.
         </p>
       </Section>
